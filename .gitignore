@@ -1,0 +1,29 @@
+# Este repositorio es PÚBLICO: se ignora todo y solo se permite lo que la web necesita.
+/*
+!/.gitignore
+!/.nojekyll
+!/CNAME
+!/index.html
+!/privacidad.html
+!/robots.txt
+!/sitemap.xml
+!/assets/
+!/js/
+!/data/
+!/[a-z][a-z]/
+
+/data/*
+!/data/casas.js
+!/data/i18n/
+
+# nunca, estén donde estén
+.fotos
+*.nuevo/
+*.pdf
+*.doc*
+*.xls*
+*.zip
+*.md
+*.env
+*.key
+*.pem
